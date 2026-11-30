@@ -189,11 +189,23 @@ For detailed documentation, visit the <a href="https://github.com/devlinx9/muon-
 
 ## Fonts
 
-**Source Code Pro** refer to <a href="https://github.com/adobe-fonts/source-code-pro/tree/release?tab=OFL-1.1-1-ov-file">Source Code Pro License</a>
+**DejaVu Sans Mono**: refer to [DejaVu Fonts License](https://github.com/dejavu-fonts/dejavu-fonts/blob/master/LICENSE)
 
-**JetBrains**: refer to <a href="https://github.com/JetBrains/JetBrainsMono/blob/master/OFL.txt">JetBrains License</a>
+**Fira Code**: refer to [Fira Code License](https://github.com/tonsky/FiraCode/blob/master/LICENSE)
 
-**Hack**: refer to <a href="https://github.com/source-foundry/Hack/blob/v3.003/LICENSE.md">Hack License</a>
+**Hack**: refer to [Hack License](https://github.com/source-foundry/Hack/blob/v3.003/LICENSE.md)
+
+**Inconsolata**: refer to [Inconsolata License](https://github.com/googlefonts/Inconsolata/blob/main/OFL.txt)
+
+**JetBrains**: refer to [JetBrains License](https://github.com/JetBrains/JetBrainsMono/blob/master/OFL.txt)
+
+**Noto Emoji**: refer to [Noto Emoji License](https://github.com/googlefonts/noto-emoji/blob/main/LICENSE)
+
+**Noto Mono**: refer to [Noto Fonts License](https://github.com/notofonts/noto-fonts/blob/main/LICENSE)
+
+**Source Code Pro**: refer to [Source Code Pro License](https://github.com/adobe-fonts/source-code-pro/tree/release?tab=OFL-1.1-1-ov-file)
+
+**UnifontEX Mono**: refer to [UnifontEX License](https://github.com/stgiga/UnifontEX/blob/main/LICENSE)
 
 ---
 
